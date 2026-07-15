@@ -4,12 +4,7 @@ A fast **fzf popup that lists every live [Claude Code](https://docs.claude.com/e
 
 Built for the "one tmux session, many Claude Code windows" workflow: when you have 15 agents going at once, the tmux status bar overflows and the tabs stop telling you anything useful. This gives you a single sortable, searchable list instead.
 
-```
-● working    7s  Opus 4.8    120k   ·    pulse_new                     docs/hermes-vm-findings          12.1
-● idle       9m  Opus 4.8    278k  ⑂ wt  concept-history-llm-passes    fix/llm-usage-run-scoping        9.2
-● idle      27m  Fable 5     365k  ⑂ wt  internal-ui-cleanup-refactor  feat/internal-ui-cleanup-refactor 2.1
-● idle      48m  Opus 4.8     79k   ·    pulse_new                     feat/hermes-skill                11.1
-```
+![cc-tmux-picker screenshot](docs/screenshot.png)
 
 Each row is one Claude Code session:
 
